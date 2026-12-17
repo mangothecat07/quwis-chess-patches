@@ -222,3 +222,18 @@ patches for other apps too, use Noam's own source.
 The bundle lands in `patches/build/libs/patches-<version>.mpp`. Building needs JDK 21+, the Android SDK
 (`ANDROID_HOME`), and GitHub Packages credentials for the Morphe plugin (`gpr.user` / `gpr.key` in
 `~/.gradle/gradle.properties`).
+
+### Building an installable APK from a Play/APKMirror bundle
+
+`scripts/build-patched-apk.sh` turns a split bundle (`.apkm`, `.apks`, `.xapk`) into a universal APK
+and patches it with the latest release bundle, using APKEditor and Morphe Desktop (both cached in
+`~/.cache/quwis-chess`):
+
+```
+./scripts/build-patched-apk.sh Chess_4.10.33-googleplay.apkm -o Chess-patched.apk
+```
+
+It merges `base` + the ABI split (`arm64-v8a`) + the density split (`xxhdpi`) so the result installs
+as a single APK without `INSTALL_FAILED_MISSING_SPLIT`. Use `-a` / `-d` for other devices,
+`--universal-only` to skip patching, `-m FILE` to choose a different `.mpp`, and `-f` to force
+unsupported app versions. It needs `java`, `curl` and `unzip`.
