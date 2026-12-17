@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-07T23:52:39",
-  "description": "Quwi's Chess Patches 1.17.0: chess.com 4.10.33 is a normal supported version now. Unlimited Game Review's coach explains the moves in local reviews there, and a winning move is no longer called missed when the best line was a mate it already avoided.",
-  "download_url": "https://github.com/quwi26/Quwis-Patches/releases/download/v1.17.0/patches-1.17.0.mpp",
+  "created_at": "2026-12-18T01:02:48",
+  "description": "Quwi's Chess Patches 1.17.0 (fork by mangothecat07) with the Stockfish analysis patch removed. chess.com 4.10.33 is supported; Unlimited Game Review's coach explains the moves in local reviews there, and a winning move is no longer called missed when the best line was a mate it already avoided.",
+  "download_url": "https://github.com/mangothecat07/quwis-chess-patches/releases/download/v1.17.0/patches-1.17.0.mpp",
   "signature_download_url": "",
   "version": "1.17.0"
 }

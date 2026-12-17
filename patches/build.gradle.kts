@@ -3,11 +3,11 @@ group = "app.noam"
 patches {
     about {
         name = "Quwi's Chess Patches"
-        description = "A fork of Noam's Morphe Patches for chess.com: Game Review on the Stockfish of your own computer, plus Great (!) and Brilliant (!!) moves."
-        source = "git@github.com:quwi26/Quwis-Patches.git"
-        author = "ImNoammm, quwi26"
+        description = "A fork of Quwi's Chess Patches for chess.com with the Stockfish analysis patch removed: Game Review on the Stockfish of your own computer, plus Great (!) and Brilliant (!!) moves."
+        source = "https://github.com/mangothecat07/quwis-chess-patches"
+        author = "ImNoammm, quwi26, mangothecat07"
         contact = "na"
-        website = "https://github.com/quwi26/Quwis-Patches"
+        website = "https://github.com/mangothecat07/quwis-chess-patches"
         license = "GNU General Public License v3.0"
     }
 }

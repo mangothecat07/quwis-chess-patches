@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/quwi26/Quwis-Patches/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/quwi26/Quwis-Patches?label=release"></a>
-  <a href="https://github.com/quwi26/Quwis-Patches/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/quwi26/Quwis-Patches/total"></a>
-  <a href="https://github.com/quwi26/Quwis-Patches/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/quwi26/Quwis-Patches"></a>
+  <a href="https://github.com/mangothecat07/quwis-chess-patches/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/mangothecat07/quwis-chess-patches?label=release"></a>
+  <a href="https://github.com/mangothecat07/quwis-chess-patches/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/mangothecat07/quwis-chess-patches/total"></a>
+  <a href="https://github.com/mangothecat07/quwis-chess-patches/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/mangothecat07/quwis-chess-patches"></a>
 </p>
 
 <p align="center">
@@ -18,14 +18,21 @@
 
 <p align="center"><sub>If you found this project helpful, please consider giving it a ⭐ on GitHub!</sub></p>
 
+> **This fork** of Quwi's Chess Patches keeps every patch except **Stockfish analysis**
+> (offline Stockfish 19 on the phone), which is removed. That patch's engine download
+> fails inside Morphe Manager on Android with an empty JVM trust store
+> (`the trustAnchors parameter must be non-empty`), and it is not needed for the
+> other patches. Game Review, Lichess reviews, Stockfish on your computer and
+> Great/Brilliant marks are unchanged.
+
 ## Install
 
 1. Add this source to [Morphe](https://morphe.software) Manager once -
-   [Add to Morphe](https://morphe.software/add-source?github=quwi26/Quwis-Patches) - or paste the URL into
+   [Add to Morphe](https://morphe.software/add-source?github=mangothecat07/quwis-chess-patches) - or paste the URL into
    **Sources**:
 
    ```
-   https://raw.githubusercontent.com/quwi26/Quwis-Patches/main/patches-bundle.json
+   https://raw.githubusercontent.com/mangothecat07/quwis-chess-patches/main/patches-bundle.json
    ```
 
 2. Patch chess.com **4.10.33**, **4.10.31**, **4.10.29**, **4.10.28** or **4.10.27**. **Unlimited Game Review** and its
@@ -53,12 +60,13 @@ Six patches, all for chess.com:
   chess.com counts its own Insights on its servers, and only for Diamond.
 
 - **Unlimited Game Review** - the base. Game Review asks who reviews the game: chess.com, Lichess's servers
-  (with your Lichess account) or, with Stockfish analysis, Stockfish on your phone, offline and without the
-  daily limit. The phone and Lichess judge moves the Lichess way (?! ? ??, accuracy and centipawn loss) in
-  chess.com's own review screen, and the phone marks the rest Best, Excellent or Good, as chess.com does.
-  Reviews are saved, so a game opens straight away the next time. On chess.com 4.10.33 the coach also
-  explains the moves in local reviews, with chess.com's own explanation engine reading the phone's
-  Stockfish evaluations; the marks stay the phone's.
+  (with your Lichess account), or Stockfish on your computer with the add-on below. (The offline phone
+  Stockfish engine is not included in this fork, because the Stockfish analysis patch is removed.) Lichess
+  and local reviews judge moves the Lichess way (?! ? ??, accuracy and centipawn loss) in chess.com's own
+  review screen, and mark the rest Best, Excellent or Good, as chess.com does. Reviews are saved, so a game
+  opens straight away the next time. On chess.com 4.10.33 the coach also explains the moves in local
+  reviews, with chess.com's own explanation engine reading the review's evaluations; the marks stay the
+  review's.
 
 - **Game Review on your computer** - adds the fourth reviewer, “Stockfish on your computer”: instead of
   searching on the phone, the review is searched by [`sf-bridge`](#stockfish-on-your-computer) on your
@@ -92,7 +100,6 @@ The rest of the patches are Noam's work, kept here and brought up to chess.com 4
 - the website's Arcade animations
 - custom Home and bottom bar
 - time controls under a minute
-- offline Stockfish analysis on the phone
 - Lichess reviews and offline Lichess puzzles
 - every bot unlocked
 - no daily Play Coach limit, Premium content, no ads or rating prompts
